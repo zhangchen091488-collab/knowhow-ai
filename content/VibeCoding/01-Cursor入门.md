@@ -136,7 +136,7 @@ flowchart TD
 
 ### Q: Cursor会泄露我的代码吗？
 
-> 本地模式下代码不上传云端。云端模式的隐私政策需自行确认。
+> 在本地编辑代码，不等于 AI 在本机处理。使用 Cursor 的 AI 功能时，相关代码可能随请求发送至 Cursor 后端，即使使用自己的 API Key 也一样。Privacy Mode 限制数据用于训练和留存，但不是离线模式；具体留存规则及例外见 [Cursor 官方数据说明](https://cursor.com/data-use)。
 
 ### Q: AI写的代码质量如何？
 
